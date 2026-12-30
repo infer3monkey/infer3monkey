@@ -1,6 +1,6 @@
 # Hi, I'm Daniel 👋
 
-I studied computer science and am working a working professional in the data engineering niche. In my personal projects I like working on anything that interests me. Thank you for checking out my profile.
+I studied computer science and currently work in the data engineering industry. Thank you for checking out my profile.
 
 ## What I'm into
 
